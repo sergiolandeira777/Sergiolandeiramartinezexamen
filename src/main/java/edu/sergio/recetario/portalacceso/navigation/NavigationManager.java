@@ -22,15 +22,7 @@ public class NavigationManager {
         NavegarA(destino, null);
     }
 
-    public void navegarA(ViewType destino, String nombreUsuario) {
-        Objects.requireNonNull(destino, "El destino no puede ser null");
 
-        URL ubicacion = NavigationManager.class.getResource(destino.getRutaFXML());
-        if (ubicacion == null) {
-            throw new IllegalStateException("No existe el FXML" + destino.getRutaFXML());
-
-        }
-    }
 
 
 
