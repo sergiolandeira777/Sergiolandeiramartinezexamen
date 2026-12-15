@@ -3,6 +3,6 @@ module edu.sergio.recetario.portalacceso {
     requires javafx.fxml;
 
 
-    opens edu.sergio.recetario.portalacceso to javafx.fxml;
+    opens edu.sergio.recetario.portalacceso.controllers to javafx.fxml;
     exports edu.sergio.recetario.portalacceso;
 }
