@@ -14,7 +14,7 @@ public enum ViewType {
         this.titulo = titulo;
     }
 
-    private String getRutaFXML() {
+    public String getRutaFXML() {
         return CARPETA_VISTAS + archivoFXML;
     }
 

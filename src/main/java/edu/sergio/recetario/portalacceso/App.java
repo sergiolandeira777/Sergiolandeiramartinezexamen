@@ -1,5 +1,7 @@
 package edu.sergio.recetario.portalacceso;
 
+import edu.sergio.recetario.portalacceso.controllers.MainLayoutController;
+import edu.sergio.recetario.portalacceso.navigation.NavigationManager;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.layout.BorderPane;
 import javafx.stage.Stage;
@@ -20,6 +22,9 @@ public class App {
 
         FXMLLoader loader = new FXMLLoader(ubicacion);
         BorderPane layoutPrincipal() = loader.load();
+
+        MainLayoutController controladorMenu = loader.getController();
+
 
 
     }
