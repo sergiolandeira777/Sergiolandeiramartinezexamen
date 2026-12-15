@@ -12,8 +12,6 @@ public enum ViewType {
     ViewType(String archivoFXML , String titulo) {
         this.archivoFXML = archivoFXML;
         this.titulo = titulo;
-
-
     }
 
     private String getRutaFXML() {
